@@ -1,0 +1,16 @@
+*{
+    padding:0; 
+    border-radius: 5px;
+    box-sizing: border-box;
+    border-color: blue;
+   
+}.table tr td{
+    background-color: aqua;
+    color: black;
+    padding: 0px;
+    border-radius: 5px;
+
+   
+   
+
+}
